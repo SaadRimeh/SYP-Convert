@@ -1,3 +1,63 @@
+# SYP-Convert
+
+A small Expo React Native app (TypeScript) located in `app/`, with assets in `assets/`.
+
+## Project Overview
+
+- **Framework:** Expo / React Native
+- **Language:** TypeScript
+- **Structure:**
+  - `app/` — application entry points and screens
+  - `assets/` — images and static assets
+  - `app.json`, `eas.json`, `package.json`, `tsconfig.json` — project config
+
+## Requirements
+
+- Node.js (LTS) and npm or Yarn
+- Expo CLI (`npm install -g expo-cli`) or use `npx expo`
+- (Optional) EAS CLI for builds: `npm install -g eas-cli`
+
+## Setup
+
+1. Install dependencies:
+
+```bash
+npm install
+# or
+# yarn
+```
+
+2. Start the Metro bundler / Expo dev server:
+
+```bash
+npx expo start
+```
+
+3. Run on a simulator or device:
+
+- Press `a` to open Android emulator
+- Press `i` to open iOS simulator (macOS only)
+- Or scan the QR code with the Expo Go app on your device
+
+## Building
+
+- For managed workflow builds using EAS:
+
+```bash
+eas build --platform android
+eas build --platform ios
+```
+
+Refer to `eas.json` for build configuration.
+
+## Contributing
+
+- Open an issue for bugs or feature requests
+- Create a branch, add changes, and open a pull request
+
+## License
+
+This project is provided as-is. Add a license if you intend to publish.
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
